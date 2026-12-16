@@ -1,0 +1,1 @@
+module.exports={name:'بنغ',aliases:[],description:'اختبار استجابة AIZEN',async execute(api,event){const ms=Date.now()-(event.startedAt||Date.now());return api.sendMessage(`🏓 AIZEN ONLINE\n⏱️ ${ms} ms`,event.threadID,event.messageID);}};
